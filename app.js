@@ -1,4 +1,4 @@
-const $=s=>document.querySelector(s), modal=$('dialog'),bar=$('progress'),statusText=$('#status'),save=$('#save'),closeBtn=$('#close')
+const $=s=>document.querySelector(s), modal=$('#download'),bar=$('progress'),statusText=$('#status'),save=$('#save'),closeBtn=$('#close')
 let voice,timer,index=0,request,file
 function pet(){
  clearTimeout(timer)
@@ -43,3 +43,15 @@ async function download(){
  }catch(e){if(!signal.aborted){statusText.textContent='下载或校验失败，请检查网络后重新下载。';closeBtn.textContent='关闭'}}
 }
 document.querySelectorAll('.get').forEach(b=>b.onclick=download)
+
+$('#preview').onclick=()=>{
+ $('#demo').showModal()
+ $('video').play().catch(()=>{})
+}
+$('#demo').onclose=()=>$('video').pause()
+$('#back').onclick=()=>$('#demo').close()
+$('#help').onclick=()=>{
+ $('details').open=true
+ $('summary').focus({preventScroll:true})
+ $('#install').scrollIntoView({block:'start'})
+}

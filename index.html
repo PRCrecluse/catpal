@@ -3,25 +3,25 @@
 <title>catpal · 在 Mac 上养一只布偶猫</title><meta name="description" content="让云朵住进你的 Mac。摸摸头，听她呼噜，看她在桌面散步。下载适用于 Apple 芯片的 catpal 6.6。">
 <link rel="icon" href="cat.svg"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
 <body><div class="sun" id="home">
-<header><a class="brand" href="#home"><img src="cat.svg" alt="" width="40" height="36">catpal</a><nav><a href="#demo">散步演示</a><a href="#install">安装指南</a><button class="get small">下载 Mac 版</button></nav></header>
-<main><div class="intro"><div class="label"><span></span> macOS 桌面宠物</div>
-<h1>在 Mac 上，<br>养一只<em>布偶猫<svg viewBox="0 0 240 21" aria-hidden="true"><path d="M5 17Q71 -1 234 9Q114 7 24 18" stroke="#f29342" fill="#f29342" stroke-width="6" stroke-linejoin="round"/></svg></em></h1>
-<p>她叫云朵。工作时静静趴在一旁，闲下来就去桌面散步。摸摸头，她会喵一声。</p></div>
+<header><a class="brand" href="#home"><img src="cat.svg" alt="" width="40" height="36">catpal</a><nav><button id="help">安装指南</button><button class="get small">下载 Mac 版</button></nav></header>
+<main><div class="intro"><div class="label"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>macOS 桌面宠物</div>
+<h1>在 Mac 上，<br>养一只布偶猫。</h1>
+<p>她叫云朵，会跟着光标转头，也会在桌面上散步。忙的时候，她就静静趴在一旁。</p></div>
 <div class="stage"><div class="shadow"></div>
 <button id="kitty" aria-label="摸摸云朵，试听猫叫"><img id="fur" src="center.png" alt="蓝眼睛、长尾巴的海豹双色布偶猫云朵" width="990" height="714"></button>
-<svg class="ticks" viewBox="0 0 70 60" aria-hidden="true"><path d="M45 41L14 25M54 29L37 5M40 55L9 54" stroke="#ec893d" stroke-width="7" stroke-linecap="round"/></svg>
-<button id="meow"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg><span>听听我的声音</span></button>
-<svg class="curl" viewBox="0 0 107 79" aria-hidden="true"><path d="M100 6C88 66 31 56 49 28C70 5 81 82 7 62M21 51L5 62L17 76" stroke="#5d462d" stroke-width="3" stroke-linecap="round" fill="none"/></svg></div>
+<svg class="ticks" viewBox="0 0 70 60" aria-hidden="true"><path d="M45 41L14 25M54 29L37 5M40 55L9 54" stroke="#181818" stroke-width="7" stroke-linecap="round"/></svg>
+<button id="meow"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg><span>听我喵一声</span></button>
+<svg class="curl" viewBox="0 0 107 79" aria-hidden="true"><path d="M100 6C88 66 31 56 49 28C70 5 81 82 7 62M21 51L5 62L17 76" stroke="#181818" stroke-width="3" stroke-linecap="round" fill="none"/></svg></div>
 <div class="actions"><button class="get primary"><svg width="23" height="26" viewBox="0 0 24 26" fill="currentColor"><path d="M17.7.4c0 3.1-2.2 5.7-5.5 5.8-.2-2.7 2.3-5.6 5.5-5.8M22 9c-5 3-3.7 9 1 10.4-1.2 3-3.4 6.5-5.8 6.5-1.8 0-3-1.2-5-1.2s-3 1.2-4.8 1.2C3.8 25.9.8 18.4 1 13.6 1.2 8 5.4 5.3 9.5 6.8c3.8 1.6 4.2-.7 7.8-.5 2 .1 3.6 1 4.7 2.7"/></svg>下载 Mac 版</button>
-<a class="play" href="#demo"><i>▶</i> 看她散步</a>
+<button class="play" id="preview"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke-linejoin="round"/></svg>看演示</button>
 <div class="info">v6.6　·　115 MB　·　macOS 13+　·　Apple 芯片</div></div></main></div>
-<section id="demo"><div><div class="label"><span></span> 自主活动模式</div><h2>她有自己的<br>散步时间。</h2><p>起身，转个弯，再慢慢趴下。想让她陪你专心工作？切换到安静模式，她就会留在原地。互动模式下，试试摸头或双击哄她睡觉。</p></div><video controls playsinline preload="none" poster="walk.jpg" src="walk.mp4" aria-label="云朵起身散步再趴下的应用演示，带脚步和猫叫声"></video></section>
-<section id="install"><h2>接云朵回家</h2><div>
-<details open><summary>如何安装？</summary><p>在搭载 Apple 芯片、运行 macOS 13 或更高版本的 Mac 上下载，解压 ZIP，将 catpal.app 拖进「应用程序」。打开后，在菜单栏点猫咪图标即可设置。</p></details>
-<details><summary>为什么 Mac 可能提示无法验证开发者？</summary><p>这是本机签名的测试版，尚未经过 Apple 公证。系统可能阻止打开。请先确认下载来源和校验值，无法确认时请勿运行。</p><code>SHA-256<br>bb1c834e3cc1000d91ee3bea50f6e46f69f685cb24dce387ceba98f6cc6dfdff</code></details>
-<details><summary>怎么让她住进洋房？</summary><p>点击桌面旁的洋房标签，打开五层洋房。把云朵拖进喜欢的房间，或叫她回到桌面。</p></details>
-<details><summary>猫叫声从哪里来？</summary><p>云朵有 9 组共 29 段真实猫声，包括轻喵、颤音和呼噜。录音仅供非商业使用，详见<a href="credits.txt">录音来源及授权</a>。</p></details>
+<dialog id="demo"><div class="row"><strong>云朵的桌面散步</strong><button aria-label="关闭演示" id="back">×</button></div><video controls playsinline preload="none" poster="walk.jpg" src="walk.mp4" aria-label="云朵起身散步再趴下的应用演示，带脚步和猫叫声"></video></dialog>
+<section id="install"><div>
+<details><summary>如何安装 catpal？</summary><p>在搭载 Apple 芯片、运行 macOS 13 或更高版本的 Mac 上下载，解压 ZIP，将 catpal.app 拖进「应用程序」。打开后，在菜单栏点猫咪图标即可设置。</p>
+<p>这是本机签名的测试版，尚未经过 Apple 公证。系统可能阻止打开。请先确认下载来源和校验值，无法确认时请勿运行。</p><code>SHA-256<br>bb1c834e3cc1000d91ee3bea50f6e46f69f685cb24dce387ceba98f6cc6dfdff</code></details>
+<details><summary>云朵能做什么？</summary><p>单击摸摸她，双击让她睡觉或醒来。右键打开控制面板，选择「安静」「互动」或「自主活动」。在自主活动模式下，她会偶尔起身走一走。</p><p>点击桌面旁的洋房标签，打开五层洋房。把云朵拖进喜欢的房间，或叫她回到桌面。</p></details>
+<details><summary>猫叫声从哪里来？</summary><p>云朵有 9 组共 29 段真实猫声，包括轻喵、颤音和呼噜。录音仅供非商业使用，详见<a download href="credits.txt">录音来源及授权</a>。</p></details>
 </div></section>
-<footer><a class="brand" href="#home"><img src="cat.svg" alt="" width="33" height="30">catpal</a><span>6.6 · 非商业使用</span><button class="get small">下载 Mac 版</button></footer>
-<dialog><h3>catpal 6.6</h3><p>适用于 Apple 芯片 · macOS 13 或更高版本<br>本机签名测试版，未经 Apple 公证，系统可能阻止打开。仅供非商业使用。</p><progress value="0" max="114984461"></progress><p id="status" role="status"></p><a id="save" hidden>保存 ZIP</a> <button class="small" id="close">取消</button></dialog>
+<footer><span>catpal 6.6</span><span>仅供非商业使用</span></footer>
+<dialog id="download"><h3>catpal 6.6</h3><p>适用于 Apple 芯片 · macOS 13 或更高版本<br>本机签名测试版，未经 Apple 公证，系统可能阻止打开。仅供非商业使用。</p><progress value="0" max="114984461"></progress><p id="status" role="status"></p><a id="save" hidden>保存 ZIP</a> <button class="small" id="close">取消</button></dialog>
 </body></html>
